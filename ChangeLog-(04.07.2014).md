@@ -7,20 +7,20 @@
 5. Ahora podrán escuchar sonidos de combate/disparo y despertar/alertarse.
 6. Se ha eliminado el código que usaban los modelos de los Infectados en la SDK 2013.
 7. Se ha agregado el comando _"sk_infected_investigate_sounds"_ que define si los infectados irán a investigar los sonidos de combate o disparo.
-8. BUGFIX: Los infectados (incluido el Jefe) ahora pueden empujar objetos con físicas
-9. BUGFIX: El sonido de Alerta ahora se reproduce
+8. **BUGFIX**: Los infectados (incluido el Jefe) ahora pueden empujar objetos con físicas
+9. **BUGFIX**: El sonido de Alerta ahora se reproduce
 10. Si mientras se reproduce la "animación al morir" el Infectado cae y se detecta que ya no esta en el suelo, la animación parara y se volverá un cadáver al instante.
 
 ## Jefe (npc_boss)
 
-1. BUGFIX: Se ha solucionado un problema al atacar.
+1. **BUGFIX**: Se ha solucionado un problema al atacar.
 2. Se ha agregado el comando _"sk_boss_allow_wander"_ que define si el Jefe puede vagar por el mapa.
 3. Los Jefes ahora atacan cualquier cosa que este delante de ellos, incluso si no tienen un enemigo.
 
 ## Director
 
-1. BUGFIX: Se ha solucionado un problema en el que estando en el estado "JEFE" se creaban aún más jefes.
-2. BUGFIX: Se ha solucionado un problema que ocasionaba que el estado "JEFE" permaneciera incluso si el Jefe había sido eliminado.
+1. **BUGFIX**: Se ha solucionado un problema en el que estando en el estado "JEFE" se creaban aún más jefes.
+2. **BUGFIX**: Se ha solucionado un problema que ocasionaba que el estado "JEFE" permaneciera incluso si el Jefe había sido eliminado.
 
 ## Armas
 
