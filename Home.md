@@ -1,1 +1,1 @@
-Por ahora la Wiki de InSource será usado para guardar los Logs de cambios al proyecto (ChangeLog). Puedes ver los mismos de cada día registrado en la parte derecha. 
+Por ahora la Wiki de InSource será usado para guardar los Logs de cambios al proyecto (ChangeLog). Puedes ver todos los registros en el cuadro de la derecha.
