@@ -7,8 +7,11 @@
 5. La música ahora será destruida cuando el Jugador se desconecte.
 6. **BUGFIX**: La música de muerte parara al momento de convertirse en un Infectado/Soldado.
 7. **BUGFIX**: El efecto de PostProcesamiento al morir ya no se aplica a los Infectados.
-8. **BUGFIX**: Se ha solucionado un problema que ocasionaba que los sonidos de los diálogos de los Jugadores se bugearan.
-9. Se ha implementado el funcionamiento de _CAISenses_ para poder "oler" y escuchar sonidos del mundo, combate y balas.
+
+## Jugadores (InSource)
+
+1. **BUGFIX**: Se ha solucionado un problema que ocasionaba que los sonidos de los diálogos de los Jugadores se bugearan.
+2. Se ha implementado el funcionamiento de _CAISenses_ para poder "oler" y escuchar sonidos del mundo, combate y balas.
 
 ## Director
 
