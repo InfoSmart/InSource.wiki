@@ -10,6 +10,15 @@
 2. Se ha añadido una función experimental que agrega un efecto en Zig Zag a las rutas en tiempo real (Diferente al anterior punto)
 3. Se ha mejorado el código al realizar un ataque cuerpo a cuerpo.
 
+## Jefe
+
+1. Al morir se dejará un charco de sangre.
+
+## Supervivientes
+
+1. Al incapacitarse se dejará un charco de sangre.
+2. Al morir se dejará un charco de sangre.
+
 ## NPC
 
 1. Se han hecho modificaciones al código de calculo de rutas.
