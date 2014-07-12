@@ -12,7 +12,7 @@
 
 ## NPC
 
-1. 
+1. Se han hecho modificaciones al código de calculo de rutas.
 
 ## Utils
 
