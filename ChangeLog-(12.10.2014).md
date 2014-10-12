@@ -7,7 +7,7 @@
 ## Luz global (env_global_light)
 
 1. Se ha reorganizado el código.
-2. Se ha agregado el comando _cl_globallight_orthosize_ que controla el radio de iluminación de la luz. **TODO:** Aumentar el valor de este comando crea sombras con menor calidad y artefactos visuales
+2. Se ha agregado el comando _cl_globallight_orthosize_ que controla el radio de iluminación de la luz. **TODO:** Aumentar el valor de este comando crea sombras con menor calidad y artefactos visuales: [Galería de fotos](http://imgur.com/a/H2sp7#0)
 3. m_flShadowAtten ahora toma el valor del comando _r_flashlightshadowatten_
 4. m_flShadowMapResolution ahora toma el valor del comando _r_flashlightdepthreshigh_
 5. m_flShadowFilterSize ahora toma el valor del comando _r_projectedtexture_filter_
