@@ -13,6 +13,7 @@
 11. Se ha agregado el comando "bot_allow_respawn"
 12. Se ha agregado el comando "bot_buddha"
 13. En el modo "Supervivencia realista" los Bots supervivientes irán a zonas aleatorias o a zonas marcadas con el atributo "INSPECT_AREA"
+14. El comando "bot_add_survivor" agregara un Bot superviviente.
 
 
 ### Director
@@ -36,6 +37,7 @@
 
 1. La entidad "director_spawn_item" se ha renombrado a "logic_item_spawn"
 2. La entidad "item_tree" se ha renombrado a "prop_tree"
+3. Se ha agregado el comando "gm_survival_realistic" para empezar una partida "Supervivencia Realista"
 
 ### Bugs conocidos
 
