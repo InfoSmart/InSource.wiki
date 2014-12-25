@@ -24,8 +24,8 @@
 
 ### Jugadores
 
-1. El ataque secundario (golpear) ahora tiene 1s de bloqueo.
-2. En el modo "Supervivencia Realista" los Jugadores no pueden caer incapacitados
+1. El ataque secundario (golpear) ahora tiene 1s de bloqueo (Comando: sv_ap_weapon_straigth_interval)
+2. En el modo "Supervivencia Realista" los Jugadores no pueden caer incapacitados (Morirán al instante)
 
 ### Armas
 
