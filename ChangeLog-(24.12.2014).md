@@ -39,6 +39,9 @@
 2. La entidad "item_tree" se ha renombrado a "prop_tree"
 3. Se ha agregado el comando "gm_survival_realistic" para empezar una partida "Supervivencia Realista"
 4. Se han creados los objetos: item_ammo_all, item_ammo_556, item_ammo_68, item_ammo_9, item_ammo_10
+5. Se ha arreglado un bug que ocasionaba que el crosshair no se mostrará.
+6. Se ha renombrado el comando "crosshair" a "cl_crosshair"
+7. Se han creado los comandos: "cl_crosshair_r", "cl_crosshair_g", "cl_crosshair_b"
 
 ### Bugs conocidos
 
