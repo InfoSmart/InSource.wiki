@@ -46,3 +46,8 @@
 2. En ocasiones los Bots pueden apartarse de la ruta establecida por querer predecir una ruta más cercana al siguiente nodo.
 3. En ocasiones los Bots pueden quedarse congelados sin razón aparente.
 4. En ocasiones los Bots pueden teletransportarse fuera del mapa.
+
+### Notas
+
+- Para probar una partida en modo "Supervivencia realista" escribe en la consola "exec start_realistic_survival"
+- Si haces lo anterior escribe en la consola "exec configure_rs" para agregar Bots
