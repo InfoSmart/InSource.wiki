@@ -38,6 +38,7 @@
 1. La entidad "director_spawn_item" se ha renombrado a "logic_item_spawn"
 2. La entidad "item_tree" se ha renombrado a "prop_tree"
 3. Se ha agregado el comando "gm_survival_realistic" para empezar una partida "Supervivencia Realista"
+4. Se han creados los objetos: item_ammo_all, item_ammo_556, item_ammo_68, item_ammo_9, item_ammo_10
 
 ### Bugs conocidos
 
