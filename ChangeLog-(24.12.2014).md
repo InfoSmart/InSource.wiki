@@ -54,3 +54,5 @@
 
 - Para probar una partida en modo "_Supervivencia realista_" escribe en la consola "exec start_realistic_survival"
 - Si haces lo anterior escribe en la consola "exec configure_rs" para agregar Bots
+
+![](http://i.imgur.com/09fBQwW.jpg)
