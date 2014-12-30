@@ -8,6 +8,7 @@
 1. Se ha agregado la opción "**Distancia de renderizado**" (_r_farz_) a las opciones.
 2. Se ha agregado la opción "**FXAA**" (_mat_fxaa_enable_) a las opciones.
 3. Se ha agregado la opción "**Rayos de sol**" (_mat_sunrays_enable_) a las opciones.
+4. Se ha arreglado un bug que ocasionaba que al aplicar cambios en las Opciones la pantalla de "Cargando..." se quedará atascada.
 
 ### Música por Capas
 
